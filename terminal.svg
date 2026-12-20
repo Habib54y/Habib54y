@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="368" viewBox="0 0 860 368" role="img" aria-label="Terminal: Novelp, Novel Promi from Bangladesh, one phone, 8 live tools, real data only">
+<defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f26"/><stop offset="1" stop-color="#140c2b"/></linearGradient></defs>
+<rect width="858" height="366" x="1" y="1" rx="20" fill="url(#t)" stroke="#2c3a6e" stroke-width="2"/>
+<circle cx="32" cy="28" r="8" fill="#ff5c5c"/><circle cx="58" cy="28" r="8" fill="#ffc233"/><circle cx="84" cy="28" r="8" fill="#2ee66b"/>
+<text x="112" y="34" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="15" fill="#7286b8">novelp@phone: ~/onchain</text>
+<rect x="0" y="50" width="860" height="1.5" fill="#22305e"/>
+<text x="34" y="78" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#7ee0ff" opacity="0" xml:space="preserve">$ whoami
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="0s" fill="freeze"/></text><text x="34" y="112" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#e6ecff" opacity="0" xml:space="preserve">  Novelp — Novel Promi, Bangladesh
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="0.7s" fill="freeze"/></text><text x="34" y="146" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#7ee0ff" opacity="0" xml:space="preserve">$ cat setup.txt
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="1.4s" fill="freeze"/></text><text x="34" y="180" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#e6ecff" opacity="0" xml:space="preserve">  one phone. no office. no team. just shipping.
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="2.1s" fill="freeze"/></text><text x="34" y="214" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#7ee0ff" opacity="0" xml:space="preserve">$ ls live-tools/ | wc -l
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="2.8s" fill="freeze"/></text><text x="34" y="248" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#8dffb0" opacity="0" xml:space="preserve">  8  (Primus · Base · Ink · GTE · Jesse · 16-chain · Gas · Toolbox)
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="3.5s" fill="freeze"/></text><text x="34" y="282" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#7ee0ff" opacity="0" xml:space="preserve">$ ./rule --check
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="4.2s" fill="freeze"/></text><text x="34" y="316" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#ffd9b0" opacity="0" xml:space="preserve">  real data only — if there is no public API, I say so.
+<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.02;1" dur="0.5s" begin="4.9s" fill="freeze"/></text>
+<text x="34" y="350" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="18" fill="#7ee0ff">$</text>
+<rect x="56" y="334" width="11" height="20" fill="#7ee0ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

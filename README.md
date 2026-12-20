@@ -1,21 +1,54 @@
 <div align="center">
 
-# Novel Promi
+<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 8 live projects orbiting in space: Primus, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
-### Web3 builder · Wallet tools · Real onchain data
+<br>
 
-I build free, phone-friendly Web3 tools that anyone can use without logging in
-or connecting a wallet — paste an address, see the real data, clearly labelled.
+<a href="https://x.com/Novelp99"><img src="button-x.svg" alt="Follow Novelp on X, @Novelp99" width="205"></a>
+<img src="button-discord.svg" alt="Discord username: Novel64" width="205">
+<a href="https://t.me/Airdroptechbd"><img src="button-telegram.svg" alt="Telegram @Airdroptechbd" width="205"></a>
+<a href="https://github.com/Habib54y"><img src="button-github.svg" alt="GitHub Habib54y" width="205"></a>
 
-**[𝕏 @Novelp99](https://x.com/Novelp99)** &nbsp;·&nbsp;
-**[Telegram @Airdroptechbd](https://t.me/Airdroptechbd)** &nbsp;·&nbsp;
-**[GitHub Habib54y](https://github.com/Habib54y)**
+**Discord:** add me by username — `Novel64` &nbsp;·&nbsp; **X:** [@Novelp99](https://x.com/Novelp99) &nbsp;·&nbsp; **Telegram:** [@Airdroptechbd](https://t.me/Airdroptechbd)
 
 </div>
 
----
+<img src="blocks.svg" alt="Animated chain of blocks" width="100%">
 
-## My rule: real data only
+## 👋 Hey, I'm Novelp
+
+<table>
+<tr>
+<td width="20%" align="center"><img src="novelp99-character.png" alt="Novelp99 character" width="130"><br><sub><b>@Novelp99</b><br>the mascot dances<br>in my sites 🪩</sub></td>
+<td>
+
+I'm **Novel Promi**, a Web3 builder from **Bangladesh** 🇧🇩 — and almost everything
+on this page was built and shipped **from a phone**. No office, no team, no funding.
+Just an idea, a late night, and a rule I don't break: **show people the real data.**
+
+I build free tools for the communities I'm part of. When a project has no public
+API for something, my site says that out loud instead of inventing a number.
+When my own copy turned out wrong after a real user tested it, I fixed the site
+and corrected the post the same day. That honesty is the whole brand.
+
+Outside code I'm a Bengali creator — I run **Kahini Kuthuri (কাহিনি কুঠুরি)**, a
+Bengali story channel on YouTube, and the music and characters in my sites are
+my own. Code, stories, songs: same job, really — make something people stay for.
+
+- 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
+- 🛠️ **8 live tools** — Primus, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
+- 🔓 **No login, no wallet connect, no seed phrases** — paste an address, see the truth
+- 🌱 **Solo and still learning** — every repo here is a real step, not a padded profile
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 8 live tools. Real data only." width="86%">
+</div>
+
+## ⚖️ My rule: real data only
 
 Every tool here follows the same principles:
 
@@ -26,7 +59,7 @@ Every tool here follows the same principles:
 - ✅ **No login, no wallet connect, no seed phrases** — read-only tools, safe to try
 - ✅ **Built for phones first** — fast, compact, and tested on mobile
 
----
+<img src="blocks.svg" alt="Animated chain of blocks" width="100%">
 
 ## Featured projects
 
@@ -88,7 +121,8 @@ An unofficial fan tribute: tap Jesse Pollak's PFP and dive from space to onchain
 </tr>
 </table>
 
----
+
+<img src="blocks.svg" alt="Animated chain of blocks" width="100%">
 
 ## Open Web3 tools
 
@@ -130,32 +164,44 @@ Seven offline-first tools in one page: EIP-55 address validator/checksum, ENS fo
 
 ---
 
-## Currently building
+<img src="blocks.svg" alt="Animated chain of blocks" width="100%">
+
+## 🔨 Currently building
 
 - **Kakya Trade** — a token launchpad interface for Ink.
   Site in development at [habib54y.github.io/ink-launchpad](https://habib54y.github.io/ink-launchpad/);
   contracts are tested locally and **not deployed to mainnet yet**, so nothing
   there should be treated as live trading.
+- **The tools above, kept honest** — I watch my own sites for bugs and fix them
+  as I find them, then say what changed. Real fixes, when there's real work.
 
----
+## 🧪 Tech I work with
 
-## Tech I work with
-
-`JavaScript` · `HTML/CSS` · `Web3 APIs` · `Public EVM RPCs` · `Blockscout` ·
-`Hyperliquid API` · `ENS` · `GitHub Pages` · `Mobile-first UI` · `3D CSS animation`
+`JavaScript` · `HTML/CSS` · `Animated SVG` · `Web3 APIs` · `Public EVM RPCs` ·
+`Blockscout` · `Hyperliquid API` · `ENS` · `GitHub Pages` · `Mobile-first UI` ·
+`3D CSS animation`
 
 Most tools are dependency-light single-page apps: fast to load, easy to audit,
-and free for the community to use.
+and free for the community to use. Even this profile is hand-made — the orbiting
+banner, the chain of blocks, the terminal and the buttons are my own animated
+SVGs, no badge services, no fake stats.
 
----
+## 🤝 Let's connect
 
-## Let's connect
+<div align="center">
 
-- 𝕏 — [@Novelp99](https://x.com/Novelp99)
-- Telegram — [@Airdroptechbd](https://t.me/Airdroptechbd)
+<a href="https://x.com/Novelp99"><img src="button-x.svg" alt="Follow Novelp on X, @Novelp99" width="205"></a>
+<img src="button-discord.svg" alt="Discord username: Novel64" width="205">
+<a href="https://t.me/Airdroptechbd"><img src="button-telegram.svg" alt="Telegram @Airdroptechbd" width="205"></a>
+
+**X:** [@Novelp99](https://x.com/Novelp99) &nbsp;·&nbsp; **Discord:** `Novel64` (add by username) &nbsp;·&nbsp; **Telegram:** [@Airdroptechbd](https://t.me/Airdroptechbd)
 
 If a tool here helps you, a star ⭐ on the repo or a repost on X helps a solo
-builder more than you know.
+phone-only builder more than you know.
+
+### Built from a phone in Bangladesh. Real data only. 🧡
+
+</div>
 
 <sub>All projects are unofficial community tools unless stated otherwise. They are not
 affiliated with or endorsed by Primus Labs, Base, Coinbase, Ink, GTE or any other
