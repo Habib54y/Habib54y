@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 8 live projects orbiting in space: Primus, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
+<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 10 live projects orbiting in space: Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
 <br>
 
@@ -36,7 +36,7 @@ Bengali story channel on YouTube, and the music and characters in my sites are
 my own. Code, stories, songs: same job, really — make something people stay for.
 
 - 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
-- 🛠️ **8 live tools** — Primus, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
+- 🛠️ **10 live projects** — Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
 - 🔓 **No login, no wallet connect, no seed phrases** — paste an address, see the truth
 - 🌱 **Solo and still learning** — every repo here is a real step, not a padded profile
 
@@ -45,7 +45,7 @@ my own. Code, stories, songs: same job, really — make something people stay fo
 </table>
 
 <div align="center">
-<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 8 live tools. Real data only." width="86%">
+<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 10 live projects. Real data only." width="86%">
 </div>
 
 ## ⚖️ My rule: real data only
