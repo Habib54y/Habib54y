@@ -76,7 +76,7 @@ Official rank & zkTLS proof dashboard for [Primus Labs](https://x.com/primus_lab
 </td>
 </tr>
 <tr>
-<td width="38%"><a href="https://habib54y.github.io/base-orbit-3d/"><img src="https://habib54y.github.io/base-orbit-3d/og-thumbnail.jpg" alt="Base Orbit 3D" width="100%"></a></td>
+<td width="38%"><a href="https://habib54y.github.io/play-for-earn-prim/"><img src="https://habib54y.github.io/play-for-earn-prim/og-thumbnail.jpg" alt="PrimPlay" width="100%"></a></td><td><h3>🎮 PrimPlay — Play for Earn $PRIM</h3><p>Unofficial Primus Labs community arcade — original playable games, AI Game Studio, levels, quests and wallet points. Points are community game points, not official $PRIM tokens.</p><p><strong><a href="https://habib54y.github.io/play-for-earn-prim/">🌐 Live</a></strong> · <strong><a href="https://github.com/Habib54y/play-for-earn-prim">💻 Code</a></strong></p></td></tr><tr><td width="38%"><a href="https://habib54y.github.io/primus-labs-guide/"><img src="https://habib54y.github.io/primus-labs-guide/og-thumbnail.jpg" alt="Primus Labs Guide" width="100%"></a></td><td><h3>📚 Primus Labs Guide A–Z</h3><p>Unofficial A–Z guide to Primus Labs (formerly PADO Labs): zkTLS + FHE, founders, timeline, funding, partners, socials and $PRIM token status, with unverified items marked.</p><p><strong><a href="https://habib54y.github.io/primus-labs-guide/">🌐 Live</a></strong> · <strong><a href="https://github.com/Habib54y/primus-labs-guide">💻 Code</a></strong></p></td></tr><tr><td width="38%"><a href="https://habib54y.github.io/base-orbit-3d/"><img src="https://habib54y.github.io/base-orbit-3d/og-thumbnail.jpg" alt="Base Orbit 3D" width="100%"></a></td>
 <td>
 
 ### 🟦 Base Orbit 3D
