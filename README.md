@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 10 live projects orbiting in space: Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
+<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 11 live projects orbiting in space: NOPA, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
 <br>
 
@@ -36,8 +36,8 @@ Bengali story channel on YouTube, and the music and characters in my sites are
 my own. Code, stories, songs: same job, really — make something people stay for.
 
 - 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
-- 🛠️ **10 live projects** — Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
-- 🔓 **No login, no wallet connect, no seed phrases** — paste an address, see the truth
+- 🛠️ **11 live projects** — NOPA (my own Web3 identity & proof score), Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
+- 🔓 **No seed phrases, ever** — the trackers are read-only (paste an address, see the truth), and NOPA keeps its login and proofs on your own device
 - 🌱 **Solo and still learning** — every repo here is a real step, not a padded profile
 
 </td>
@@ -45,7 +45,7 @@ my own. Code, stories, songs: same job, really — make something people stay fo
 </table>
 
 <div align="center">
-<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 10 live projects. Real data only." width="86%">
+<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 11 live projects. Real data only." width="86%">
 </div>
 
 ## ⚖️ My rule: real data only
@@ -56,7 +56,7 @@ Every tool here follows the same principles:
 - ✅ **No fake numbers** — no invented points, ranks, mappings or airdrop claims
 - ✅ **Limits said out loud** — if a project has no public API for something, the site says so
   instead of guessing; a failed request is never displayed as a zero balance
-- ✅ **No login, no wallet connect, no seed phrases** — read-only tools, safe to try
+- ✅ **No seed phrases, ever** — trackers are read-only with no login; NOPA's login and proofs stay in your own browser
 - ✅ **Built for phones first** — fast, compact, and tested on mobile
 
 <img src="blocks.svg" alt="Animated chain of blocks" width="100%">
@@ -64,6 +64,17 @@ Every tool here follows the same principles:
 ## Featured projects
 
 <table>
+<tr>
+<td width="38%"><a href="https://habib54y.github.io/nopa/"><img src="https://habib54y.github.io/nopa/og-thumbnail.jpg" alt="NOPA — Web3 Identity & Proof Score" width="100%"></a></td>
+<td>
+
+### 🪪 NOPA — Web3 Identity & Proof Score
+My own project: one identity passport with **25 proofs** (exchange, multi-chain wallet, social, AI and more) feeding a **0–1000 Identity Score** with levels and badges, a login-first profile, settings that sync with your proofs, and a help chat that answers in English, Bengali and Roman Bengali. Honest v1: accounts, proofs and score live in your browser's local storage — no real OAuth verification yet, and it says so instead of faking it.
+
+**[🌐 Live](https://habib54y.github.io/nopa/)** · **[💻 Code](https://github.com/Habib54y/nopa)**
+
+</td>
+</tr>
 <tr>
 <td width="38%"><a href="https://habib54y.github.io/primus-score-checker/"><img src="https://habib54y.github.io/primus-score-checker/og-thumbnail.jpg" alt="Primus Score Checker" width="100%"></a></td>
 <td>
@@ -203,7 +214,7 @@ phone-only builder more than you know.
 
 </div>
 
-<sub>All projects are unofficial community tools unless stated otherwise. They are not
+<sub>NOPA is my own project; the other projects are unofficial community tools unless stated otherwise. They are not
 affiliated with or endorsed by Primus Labs, Base, Coinbase, Ink, GTE or any other
 project named above. Data comes from public sources and can change or lag; always
 verify important numbers on the project's official site. Nothing here is financial
