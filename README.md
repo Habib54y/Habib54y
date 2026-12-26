@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 11 live projects orbiting in space: NOPA, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
+<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 12 live projects orbiting in space: NOPA, Proof of Humanity Directory, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
 <br>
 
@@ -36,7 +36,7 @@ Bengali story channel on YouTube, and the music and characters in my sites are
 my own. Code, stories, songs: same job, really — make something people stay for.
 
 - 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
-- 🛠️ **11 live projects** — NOPA (my own Web3 identity & proof score), Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
+- 🛠️ **12 live projects** — NOPA (my own Web3 identity & proof score), Proof of Humanity Directory, Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
 - 🔓 **No seed phrases, ever** — the trackers are read-only (paste an address, see the truth), and NOPA keeps its login and proofs on your own device
 - 🌱 **Solo and still learning** — every repo here is a real step, not a padded profile
 
@@ -45,7 +45,7 @@ my own. Code, stories, songs: same job, really — make something people stay fo
 </table>
 
 <div align="center">
-<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 11 live projects. Real data only." width="86%">
+<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 12 live projects. Real data only." width="86%">
 </div>
 
 ## ⚖️ My rule: real data only
@@ -127,6 +127,17 @@ Wallet activity on the venues GTE routes to — real Hyperliquid and LayerZero A
 An unofficial fan tribute: tap Jesse Pollak's PFP and dive from space to onchain earth through **60 real, sourced chapters** of Jesse, Brian Armstrong, Coinbase and Base. Every chapter links its source — nothing padded or invented.
 
 **[🌐 Live](https://habib54y.github.io/jesse-base-dive/)** · **[💻 Code](https://github.com/Habib54y/jesse-base-dive)**
+
+</td>
+</tr>
+<tr>
+<td width="38%"><a href="https://habib54y.github.io/proof-of-humanity-directory/"><img src="https://habib54y.github.io/proof-of-humanity-directory/og-thumbnail.svg" alt="Proof of Humanity Directory" width="100%"></a></td>
+<td>
+
+### 🧬 Proof of Humanity Directory
+Every Web3 way to prove you are a unique human, in one place — **19 active and 3 closed projects** compared side by side, Primus Labs first: zkTLS, biometrics, document ZK, social vouch, credential aggregators and DID infra. Search, filters, a 3-question finder, a phone-first getting-started order for Bangladesh, and shut-down projects clearly marked so nobody wastes time verifying on them.
+
+**[🌐 Live](https://habib54y.github.io/proof-of-humanity-directory/)** · **[💻 Code](https://github.com/Habib54y/proof-of-humanity-directory)**
 
 </td>
 </tr>
