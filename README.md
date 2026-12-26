@@ -32,7 +32,8 @@ When my own copy turned out wrong after a real user tested it, I fixed the site
 and corrected the post the same day. That honesty is the whole brand.
 
 The music and characters in my sites are my own. Code, design, sound: same job,
-really — make something people stay for.
+really — make something people stay for. Outside Web3 I also create Bengali
+stories on my YouTube channel **Kahini Kuthuri (কাহিনি কুঠুরি)**.
 
 - 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
 - 🛠️ **12+ live projects** — NOPA (my own Web3 identity & proof score), Proof of Humanity Directory, Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
@@ -42,6 +43,22 @@ really — make something people stay for.
 </td>
 </tr>
 </table>
+
+## 🧑‍💻 Builder & Web3 experience
+
+I'm a **phone-only Web3 builder from Bangladesh** — no office, no team, no
+funding, just shipping real tools from a phone and testing them on mobile first.
+
+- 🛠️ **12+ live projects** shipped and maintained in public
+- 🔵 **Base** — Base Orbit 3D wallet tracker with real onchain activity
+- 🟣 **Ink** — Ink Points Radar with real points/activity data
+- 📈 **GTE** — GTE Trader Radar, honest about what public APIs can and cannot show
+- 🔐 **Primus** — Primus Score Checker, Primus Labs Guide and PrimPlay
+- 🪪 **NOPA** — my own Web3 identity & proof score project
+- 🚧 **Based Up** — Hyperliquid-style perps terminal, in progress (not live yet)
+- 🎬 **Creator** — Bengali story videos on YouTube channel **Kahini Kuthuri (কাহিনি কুঠুরি)**
+- ⚖️ **Real data only** — official APIs, public RPCs and explorers; no fake
+  numbers, points, ranks or airdrop claims, and limits are said out loud
 
 <div align="center">
 <img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 12+ live projects. Real data only." width="86%">
