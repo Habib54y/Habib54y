@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 12+ live projects orbiting in space: NOPA, Proof of Humanity Directory, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
+<img src="banner-v4.svg?v=202612270230" alt="Novelp — Novel Promi, Web3 builder. His 12+ live projects orbiting in space: NOPA, Proof of Humanity Directory, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
 <br>
 
