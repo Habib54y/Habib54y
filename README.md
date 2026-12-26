@@ -55,7 +55,6 @@ funding, just shipping real tools from a phone and testing them on mobile first.
 - 📈 **GTE** — GTE Trader Radar, honest about what public APIs can and cannot show
 - 🔐 **Primus** — Primus Score Checker, Primus Labs Guide and PrimPlay
 - 🪪 **NOPA** — my own Web3 identity & proof score project
-- 🚧 **Based Up** — Hyperliquid-style perps terminal, in progress (not live yet)
 - 🎬 **Creator** — Bengali story videos on YouTube channel **Kahini Kuthuri (কাহিনি কুঠুরি)**
 - ⚖️ **Real data only** — official APIs, public RPCs and explorers; no fake
   numbers, points, ranks or airdrop claims, and limits are said out loud
@@ -77,9 +76,9 @@ Every tool here follows the same principles:
 
 <img src="blocks.svg" alt="Animated chain of blocks" width="100%">
 
-<div align="center"><img src="orbit-cards.svg" alt="Featured orbit: Base Orbit 3D, Ink Points Radar, Proof of Humanity, Primus Checker, NOPA, GTE Trader Radar, Jesse Base Dive, Based Up in progress" width="100%"></div>
+<div align="center"><img src="orbit-cards.svg" alt="Featured orbit: Base Orbit 3D, Ink Points Radar, Proof of Humanity, Primus Checker, NOPA, GTE Trader Radar, Jesse Base Dive, PrimPlay" width="100%"></div>
 
-> 🚧 **Based Up** — a Hyperliquid-style perps terminal is in progress. Not live yet; it will be linked here only when it really works.
+> 🎮 **PrimPlay** — 104 free games in an unofficial Primus community arcade, live at [habib54y.github.io/play-for-earn-prim](https://habib54y.github.io/play-for-earn-prim/). Points stay on your device — community game points, not official $PRIM.
 
 ## Featured projects
 
