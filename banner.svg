@@ -19,13 +19,12 @@
 <text x="355" y="128" font-size="92" font-weight="900" font-style="italic" fill="#a8005c" letter-spacing="2">NOVELP</text>
 <text x="350" y="120" font-size="92" font-weight="900" font-style="italic" fill="#ffffff" letter-spacing="2" filter="url(#glow)">NOVELP</text>
 <g font-size="25" font-weight="700">
-<rect x="360" y="145" width="250" height="44" rx="22" fill="#7a0047" opacity=".85"/><text x="385" y="175" fill="#fff">◉  @Novelp99</text>
+<rect x="360" y="145" width="250" height="44" rx="22" fill="#7a0047" opacity=".85"/><g transform="translate(380 151) scale(1.35)"><path fill="#fff" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></g><text x="428" y="175" fill="#fff">@Novelp99</text>
 <rect x="360" y="200" width="285" height="44" rx="22" fill="#ff77bd" opacity=".9"/><text x="385" y="230" fill="#fff">⬡  Web3 Builder</text>
 <rect x="360" y="255" width="360" height="44" rx="22" fill="#7a0047" opacity=".85"/><text x="385" y="285" fill="#fff">GitHub: Habib54y</text>
 </g>
 <text x="660" y="175" font-size="24" font-weight="700" fill="#ffe3f3">Bangladesh</text>
-<text x="660" y="230" font-size="24" font-weight="700" fill="#ffe3f3">12 live projects</text>
-<text x="660" y="285" font-size="24" font-weight="700" fill="#ffe3f3">Real data</text>
+<text x="660" y="230" font-size="24" font-weight="700" fill="#ffe3f3">Real data</text>
 <g class="float2">
 <rect x="900" y="215" width="82" height="82" rx="14" fill="url(#glass)" stroke="#fff" stroke-opacity=".7"/>
 <text x="922" y="268" font-size="42" font-weight="900" fill="#fff">N</text>
