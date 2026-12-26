@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 12 live projects orbiting in space: NOPA, Proof of Humanity Directory, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
+<img src="banner.svg" alt="Novelp — Novel Promi, Web3 builder. His 12+ live projects orbiting in space: NOPA, Proof of Humanity Directory, Primus, PrimPlay, Base, Ink, GTE, Jesse, Multichain, Gas and Toolbox. Real data, no fake numbers." width="100%">
 
 <br>
 
@@ -31,12 +31,11 @@ API for something, my site says that out loud instead of inventing a number.
 When my own copy turned out wrong after a real user tested it, I fixed the site
 and corrected the post the same day. That honesty is the whole brand.
 
-Outside code I'm a Bengali creator — I run **Kahini Kuthuri (কাহিনি কুঠুরি)**, a
-Bengali story channel on YouTube, and the music and characters in my sites are
-my own. Code, stories, songs: same job, really — make something people stay for.
+The music and characters in my sites are my own. Code, design, sound: same job,
+really — make something people stay for.
 
 - 📱 **Phone-only builder** — so every tool is phone-first, fast and tested on mobile
-- 🛠️ **12 live projects** — NOPA (my own Web3 identity & proof score), Proof of Humanity Directory, Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
+- 🛠️ **12+ live projects** — NOPA (my own Web3 identity & proof score), Proof of Humanity Directory, Primus score checker, PrimPlay arcade, Primus Labs Guide, Base, Ink, GTE, a Jesse tribute dive, and 3 open Web3 tools
 - 🔓 **No seed phrases, ever** — the trackers are read-only (paste an address, see the truth), and NOPA keeps its login and proofs on your own device
 - 🌱 **Solo and still learning** — every repo here is a real step, not a padded profile
 
@@ -45,7 +44,7 @@ my own. Code, stories, songs: same job, really — make something people stay fo
 </table>
 
 <div align="center">
-<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 12 live projects. Real data only." width="86%">
+<img src="terminal.svg" alt="Terminal: whoami — Novelp, Novel Promi, Bangladesh. One phone, no office, no team, just shipping. 12+ live projects. Real data only." width="86%">
 </div>
 
 ## ⚖️ My rule: real data only
@@ -60,6 +59,10 @@ Every tool here follows the same principles:
 - ✅ **Built for phones first** — fast, compact, and tested on mobile
 
 <img src="blocks.svg" alt="Animated chain of blocks" width="100%">
+
+<div align="center"><img src="orbit-cards.svg" alt="Featured orbit: Base Orbit 3D, Ink Points Radar, Proof of Humanity, Primus Checker, NOPA, GTE Trader Radar, Jesse Base Dive, Based Up in progress" width="100%"></div>
+
+> 🚧 **Based Up** — a Hyperliquid-style perps terminal is in progress. Not live yet; it will be linked here only when it really works.
 
 ## Featured projects
 
